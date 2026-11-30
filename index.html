@@ -594,30 +594,59 @@ h6 {
     font-weight: 600;
     transition: background-color 0.3s ease;
 }
-    .featured-tool {
+    
+.featured-tool {
+    display: flex;
+    align-items: center;
+    gap: 22px;
     margin-top: 30px;
-    padding: 25px 20px;
+    padding: 25px;
     background-color: #F0F3EC;
     border: 1px solid var(--teal);
     border-radius: 15px;
+    text-align: left;
 }
 
-.featured-tool .resource-icon {
-    font-size: 2.2rem;
-    margin-bottom: 10px;
+.featured-tool-icon {
+    flex-shrink: 0;
+    font-size: 3.5rem;
+    width: 95px;
+    text-align: center;
+}
+
+.featured-tool-content {
+    flex: 1;
+}
+
+.featured-tool-label {
+    display: inline-block;
+    padding: 5px 13px;
+    margin-bottom: 8px;
+    background-color: #C8E9E1;
+    color: var(--dark-teal);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 
 .featured-tool h4 {
     color: var(--dark-teal);
     font-family: 'Poppins', sans-serif;
     font-size: 1.2rem;
-    margin: 0 0 12px;
+    margin: 0 0 8px;
 }
 
 .featured-tool p {
     font-size: .95rem;
-    margin-bottom: 18px;
+    line-height: 1.5;
+    margin-bottom: 15px;
 }
+
+.featured-tool .resource-link {
+    margin-top: 0;
+}
+
 
 .resource-link:hover {
     background-color: var(--teal);
@@ -667,7 +696,32 @@ h6 {
 
     .resource-card h3 {
         font-size: 1.3rem;
+    
+    .featured-tool {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+        padding: 22px 16px;
     }
+
+    .featured-tool-icon {
+        width: auto;
+        font-size: 2.8rem;
+    }
+
+    .featured-tool-content {
+        width: 100%;
+    }
+
+    .featured-tool h4 {
+        font-size: 1.1rem;
+    }
+
+    .featured-tool .resource-link {
+        display: inline-block;
+        max-width: 100%;
+    }
+}
 
     .resource-tag {
         font-size: 0.7rem;
@@ -1334,9 +1388,14 @@ section#podcast.podcast .podcast-description {
 
     <!-- FEATURED TOOL -->
 
-    <div class="featured-tool">
+    
+<div class="featured-tool">
+    <div class="featured-tool-icon">
+        📦
+    </div>
 
-        <div class="resource-icon">📦</div>
+    <div class="featured-tool-content">
+        <span class="featured-tool-label">FEATURED TOOL</span>
 
         <h4>Home Medical Supply Tracker</h4>
 
@@ -1349,37 +1408,12 @@ section#podcast.podcast .podcast-description {
            class="resource-link">
             Open Supply Tracker →
         </a>
-
     </div>
+</div>
+
 
 </div>
 
-            
-<!-- HOME MEDICAL SUPPLY TRACKER -->
-
-<div class="resource-card resource-tracker">
-
-    <div class="resource-icon">📦</div>
-
-    <h3>Home Medical Supply Tracker</h3>
-
-    <p>
-        Managing medical supplies at home can be a job of its own.
-        This practical tool helps families and caregivers track
-        inventory, monitor usage, manage orders, and coordinate
-        with their care team.
-    </p>
-
-    <span class="resource-tag">
-        LESS WORRYING ABOUT SUPPLIES. MORE TIME FOR WHAT MATTERS.
-    </span>
-
-    <a href="https://supplies.rebootingmotherhood.com"
-       class="resource-link">
-        Open the Home Medical Supply Tracker →
-    </a>
-
-</div>
 
 
         </div>
