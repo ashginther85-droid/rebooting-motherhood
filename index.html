@@ -1028,6 +1028,48 @@ h6 {
     margin: 10px 0;
 }
 
+
+/* CONTACT & SOCIAL LINKS */
+.footer-email {
+    display: inline-block;
+    color: var(--cream);
+    font-weight: 700;
+    text-decoration: none;
+    margin: 0 0 18px;
+    overflow-wrap: anywhere;
+}
+
+.footer-email:hover,
+.footer-socials a:hover {
+    color: var(--yellow);
+}
+
+.footer-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid rgba(247, 244, 227, 0.35);
+    border-radius: 24px;
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.footer-socials a:hover {
+    border-color: var(--yellow);
+    background-color: rgba(247, 244, 227, 0.08);
+}
+
 /* MOBILE RESPONSIVE */
 
 @media (max-width: 768px) {
@@ -1101,6 +1143,7 @@ section#podcast.podcast .podcast-description {
             <a href="#community">Community</a>
             <a href="#podcast">Podcast</a>
             <a href="#resources">Resources</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
@@ -1542,18 +1585,45 @@ section#podcast.podcast .podcast-description {
 
         </div>
 
-        <div class="footer-connect">
+        <div class="footer-connect" id="contact">
 
-            <h3>Stay Connected</h3>
+            <h3>Let's Stay Connected</h3>
 
             <p>
-                More coffee. More conversations.
-                More figuring it out together.
+                Follow along, join the conversation, or just say hello.
+                There's room for everyone here.
             </p>
 
-            <a href="#community" class="footer-button">
-                Let's Reboot
+            <a class="footer-email"
+               href="mailto:Ashley@RebootingMotherhood.com">
+                Ashley@RebootingMotherhood.com
             </a>
+
+            <div class="footer-socials" aria-label="Rebooting Motherhood social media links">
+                <a href="https://www.facebook.com/share/1EDiF454E6/"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Visit Rebooting Motherhood on Facebook">
+                    <span aria-hidden="true">f</span> Facebook
+                </a>
+
+                <a href="https://www.tiktok.com/@ashmd85"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Visit Ash the Reboot on TikTok">
+                    <span aria-hidden="true">♪</span> TikTok
+                </a>
+
+                <a href="https://youtube.com/@rebootingmotherhood"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Visit Rebooting Motherhood on YouTube">
+                    <span aria-hidden="true">▶</span> YouTube
+                </a>
+
+                <a href="https://open.spotify.com/show/6Ne1THuWbZoW3Qe34E67qu"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Listen to the Rebooting Motherhood Podcast on Spotify">
+                    <span aria-hidden="true">♫</span> Spotify
+                </a>
+            </div>
 
         </div>
 
